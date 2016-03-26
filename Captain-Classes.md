@@ -14,7 +14,7 @@ Ultimate: Letter of Marque - Invulnerable for 15 seconds
 Primary: Salvo - Your cannons fire 3x without reloading
 Secondary: Highest bidder - repairs 100 hull on any targeted ship
 
-
+[Back to top](#freebooter-mutineer-renegade-smuggler)
 # Mutineer
 These Captains are generally disgruntled first mates formerly in military service who cast aside their captains and set off on their own.
 
@@ -27,6 +27,7 @@ Primary Mutiny - 50% chance to deal 50% damage to your opponent or 50% to you.
 Mass Mutiny (ultimate) steals 10% of crew from all surrounding ships.
 Secondary - Rousing Speech: Doubles your crew for 10 seconds.
 
+[Back to top](#freebooter-mutineer-renegade-smuggler)
 # Renegade
 Ex military gone private like mercenary.  like a fighter
 Primary: Point Blank - short range AOE attack that does damage and stuns
@@ -39,6 +40,7 @@ Primary: Point Blank - short range AOE attack that does damage and stuns
 Ultimate: Free spirit - 2x sailing speed for 20 seconds
 
 
+[Back to top](#freebooter-mutineer-renegade-smuggler)
 # Smuggler
 Stealth based with favored terrain
 
