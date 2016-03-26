@@ -1,3 +1,7 @@
+This page describes the playable classes within the game
+
+[Freebooter](#Freebooter)
+
 # Freebooter
 The Freebooter enters the fray possessing unquestionable conviction in their choice to take to combat in the high seas and the resources and connections to make a go of it .  Often possessing a Letter of Marque, instructions from a noble to recover stolen treasure or choosing to eliminate a certain class of naval power, their conviction drives their crew beyond all others to feats of great precision and stamina.
 
