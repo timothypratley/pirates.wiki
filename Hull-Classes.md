@@ -58,10 +58,10 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Acceleration | 3 second (to reach top speed) |
 | Crew | 8 |
 | Gun emplacements | 6 (2 port, 2 starboard, 1 aft, 1 stern) |
-| Gun penalty | 5 knots for each gun after the second |
+| Gun penalty | 1 knots for each gun after the second |
 | Hull | 60 |
 | Maneuverability | 120 degrees / second |
-| Speed | 50 knots |
+| Speed | 16 knots |
 
 # Galleon
 
@@ -70,7 +70,7 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Acceleration | 4 second (to reach top speed) |
 | Crew | 12 |
 | Gun emplacements | 8 (3 port, 3 starboard, 1 aft, 1 stern) |
-| Gun penalty | 5 knots for each gun after the fourth |
+| Gun penalty | 1 knots for each gun after the fourth |
 | Hull | 80 |
 | Maneuverability | 90 degrees / second |
-| Speed | 60 knots |
+| Speed | 12 knots |
