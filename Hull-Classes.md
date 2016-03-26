@@ -8,7 +8,7 @@ Smallest, fastest, weakest
 | Gun emplacements | 1 (bow) |
 | Hull | 20 |
 | Maneuverability | 180 degrees / second |
-| Speed | 30 knots |
+| Speed | 40 knots |
 
 # Merchantman
 Common NPC ship, high hull, medium speed
