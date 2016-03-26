@@ -11,19 +11,6 @@ Any captain worth their salt can get their hands on the swift and maneuverable s
 | Maneuverability | 180 degrees / second |
 | Base speed | 40 knots |
 
-# Escort 
-Refitted merchantman designed to bear more arms and move more swiftly
-
-| Attribute| Value |
-| --- | --- |
-| Acceleration | 5 second (to reach top speed) |
-| Crew | 4 |
-| Gun emplacements | 2 (1 port, 1 starboard - or - 1 aft, 1 stern) |
-| Gun penalty | 0 knots |
-| Hull | 100 |
-| Maneuverability | 90 degrees / second |
-| Speed | 30 knots |
-
 # Merchantman
 The workhorses of the see, the merchantman carries the goods that are the lifeblood of trade and prosperity in the west.
 
@@ -37,6 +24,19 @@ The workhorses of the see, the merchantman carries the goods that are the lifebl
 | Maneuverability | 45 degrees / second |
 | Speed | 20 knots |
 
+# Escort 
+Refitted merchantman designed to bear more arms and move more swiftly
+
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 2 second (to reach top speed) |
+| Crew | 4 |
+| Gun emplacements | 2 (1 port, 1 starboard - or - 1 aft, 1 stern) |
+| Gun penalty | 0 knots |
+| Hull | 40 |
+| Maneuverability | 90 degrees / second |
+| Speed | 30 knots |
+
 # Caravel
 The first hull along the way to a full ship of the line, caravels represent a potent upgrade from the sloop by doubling the firepower and only sacrificing the bare minimum of hull performance.
 
@@ -46,12 +46,31 @@ The first hull along the way to a full ship of the line, caravels represent a po
 | Crew | 3 |
 | Gun emplacements | 2 (bow) |
 | Gun penalty | 5 knots (for each gun beyond the first) |
-| Hull | 20 |
-| Maneuverability | 180 degrees / second |
+| Hull | 40 |
+| Maneuverability | 150 degrees / second |
 | Speed | 40 knots |
 
 # Frigate
-Fast, strong hull, many cannons
+This hull is the first access most captains have to a Ship Of The Line, capable of broadsides.  
+
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 3 second (to reach top speed) |
+| Crew | 8 |
+| Gun emplacements | 6 (2 port, 2 starboard, 1 aft, 1 stern) |
+| Gun penalty | 5 knots for each gun after the second |
+| Hull | 60 |
+| Maneuverability | 120 degrees / second |
+| Speed | 50 knots |
 
 # Galleon
-Slow, much hull, much cannon
+
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 4 second (to reach top speed) |
+| Crew | 12 |
+| Gun emplacements | 8 (3 port, 3 starboard, 1 aft, 1 stern) |
+| Gun penalty | 5 knots for each gun after the fourth |
+| Hull | 80 |
+| Maneuverability | 90 degrees / second |
+| Speed | 60 knots |
