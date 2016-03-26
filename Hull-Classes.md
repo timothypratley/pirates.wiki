@@ -1,5 +1,5 @@
 # Sloop
-Smallest, fastest, weakest
+Any captain worth their salt can get their hands on the swift and maneuverable sloop.  These simple ships have served in their current form for many years, a testament to their design and versatility.
 
 | Attribute| Value |
 | --- | --- |
@@ -11,7 +11,16 @@ Smallest, fastest, weakest
 | Speed | 40 knots |
 
 # Merchantman
-Common NPC ship, high hull, medium speed
+The workhorses of the see, the merchantman carries the goods that are the lifeblood of trade and prosperity in the west.
+
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 10 second (to reach top speed) |
+| Crew | 4 |
+| Gun emplacements | 1 (varied) |
+| Hull | 100 |
+| Maneuverability | 45 degrees / second |
+| Speed | 20 knots |
 
 # Frigate
 Fast, strong hull, many cannons
