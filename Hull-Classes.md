@@ -10,6 +10,18 @@ Any captain worth their salt can get their hands on the swift and maneuverable s
 | Maneuverability | 180 degrees / second |
 | Speed | 40 knots |
 
+# Escort 
+Refitted merchantman designed to bear more arms and move more swiftly
+
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 5 second (to reach top speed) |
+| Crew | 4 |
+| Gun emplacements | 2 (1 port, 1 starboard - or 1 aft, 1 stern) |
+| Hull | 100 |
+| Maneuverability | 60 degrees / second |
+| Speed | 20 knots |
+
 # Merchantman
 The workhorses of the see, the merchantman carries the goods that are the lifeblood of trade and prosperity in the west.
 
@@ -21,6 +33,7 @@ The workhorses of the see, the merchantman carries the goods that are the lifebl
 | Hull | 100 |
 | Maneuverability | 45 degrees / second |
 | Speed | 20 knots |
+
 
 # Frigate
 Fast, strong hull, many cannons
