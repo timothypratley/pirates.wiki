@@ -17,7 +17,7 @@ Refitted merchantman designed to bear more arms and move more swiftly
 | --- | --- |
 | Acceleration | 5 second (to reach top speed) |
 | Crew | 4 |
-| Gun emplacements | 2 (1 port, 1 starboard - or 1 aft, 1 stern) |
+| Gun emplacements | 2 (1 port, 1 starboard - or - 1 aft, 1 stern) |
 | Hull | 100 |
 | Maneuverability | 60 degrees / second |
 | Speed | 20 knots |
@@ -33,6 +33,9 @@ The workhorses of the see, the merchantman carries the goods that are the lifebl
 | Hull | 100 |
 | Maneuverability | 45 degrees / second |
 | Speed | 20 knots |
+
+# Caravel
+The first hull along the way to a full ship of the line, caravels provide a potent upgrade from the sloop without 
 
 
 # Frigate
