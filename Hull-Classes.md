@@ -22,7 +22,7 @@ The workhorses of the see, the merchantman carries the goods that are the lifebl
 | Gun penalty | 0 knots |
 | Hull | 100 |
 | Maneuverability | 45 degrees / second |
-| Speed | 20 knots |
+| Speed | 10 knots |
 
 # Escort 
 Refitted merchantman designed to bear more arms and move more swiftly
@@ -35,7 +35,7 @@ Refitted merchantman designed to bear more arms and move more swiftly
 | Gun penalty | 0 knots |
 | Hull | 40 |
 | Maneuverability | 90 degrees / second |
-| Speed | 30 knots |
+| Speed | 10 knots |
 
 # Caravel
 The first hull along the way to a full ship of the line, caravels represent a potent upgrade from the sloop by doubling the firepower and only sacrificing the bare minimum of hull performance.
@@ -45,10 +45,10 @@ The first hull along the way to a full ship of the line, caravels represent a po
 | Acceleration | 2 second (to reach top speed) |
 | Crew | 3 |
 | Gun emplacements | 2 (aft and stern) |
-| Gun penalty | 5 knots (for each gun beyond the first) |
+| Gun penalty | 2 knots (for each gun beyond the first) |
 | Hull | 40 |
 | Maneuverability | 150 degrees / second |
-| Speed | 40 knots |
+| Speed | 18 knots |
 
 # Frigate
 This hull is the first access most captains have to a Ship Of The Line, capable of broadsides.  
