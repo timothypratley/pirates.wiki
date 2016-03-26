@@ -8,7 +8,7 @@ Any captain worth their salt can get their hands on the swift and maneuverable s
 | Gun emplacements | 1 (bow) |
 | Hull | 20 |
 | Maneuverability | 180 degrees / second |
-| Speed | 40 knots |
+| Base speed | 45 knots |
 
 # Escort 
 Refitted merchantman designed to bear more arms and move more swiftly
@@ -35,8 +35,16 @@ The workhorses of the see, the merchantman carries the goods that are the lifebl
 | Speed | 20 knots |
 
 # Caravel
-The first hull along the way to a full ship of the line, caravels provide a potent upgrade from the sloop without 
+The first hull along the way to a full ship of the line, caravels represent a potent upgrade from the sloop by doubling the firepower and only sacrificing the bare minimum of hull performance
 
+| Attribute| Value |
+| --- | --- |
+| Acceleration | 2 second (to reach top speed) |
+| Crew | 3 |
+| Gun emplacements | 2 (bow) |
+| Hull | 20 |
+| Maneuverability | 180 degrees / second |
+| Speed | 35 knots |
 
 # Frigate
 Fast, strong hull, many cannons
