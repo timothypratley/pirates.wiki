@@ -16,3 +16,5 @@ So to fight I would be:
 Moving right hand between say M (deck canon) Comma (starboard broadside) Full Stop (poop gun) Slash (port broadside)
 
 Moving left hand wsad to jockey for position and control speed
+
+There is a finate range.  You shoot the Canon people in the way get hit.
