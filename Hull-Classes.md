@@ -5,7 +5,7 @@ Any captain worth their salt can get their hands on the swift and maneuverable s
 | --- | --- |
 | Acceleration | 1 second (to reach top speed) |
 | Crew | 2 |
-| Gun emplacements | 1 (bow) |
+| Gun emplacements | 1 (bow or stern) |
 | Gun penalty | 0 knots |
 | Hull | 20 |
 | Maneuverability | 180 degrees / second |
@@ -44,7 +44,7 @@ The first hull along the way to a full ship of the line, caravels represent a po
 | --- | --- |
 | Acceleration | 2 second (to reach top speed) |
 | Crew | 3 |
-| Gun emplacements | 2 (bow) |
+| Gun emplacements | 2 (aft and stern) |
 | Gun penalty | 5 knots (for each gun beyond the first) |
 | Hull | 40 |
 | Maneuverability | 150 degrees / second |
