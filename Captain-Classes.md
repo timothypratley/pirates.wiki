@@ -33,15 +33,14 @@ Natural opportunists more often than not leading a ragtag mistrustful crew Mutin
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
 # Renegade
-Ex military gone private like mercenary.  like a fighter
-Primary: Point Blank - short range AOE attack that does damage and stuns
-Secondary Enrage: Immune from cannon fire and slowing effects
-Ultimate - Free spirit - 2x sailing speed for 10 seconds
+Previously serving in the Majesty's navy, Renegades combine military experience with a love of the ocean and naval fighting in general
 
-## Abilities
-Secondary Enrage: Immune from cannon fire and slowing effects
-Primary: Point Blank - short range AOE attack that does damage and stuns
-Ultimate: Free spirit - 2x sailing speed for 20 seconds
+| Type | Name | Description | Cooldown |Warmup | Target | Range 
+|------|------|------|------|------|------|------|
+| Primary | Allside | All guns on the captains ship fire immediately with reduced range, ignoring existing gun timers.  Any ship damaged by this attack is becalmed for 400ms for each hull point of damage taken from the allside.   | 2 x the total ms of belcalming caused by the allside |  0ms | None | Boarding |
+| Secondary | Pursuit powder | The bow gun fires immediately with increased range, ignoring existing run times.  The projectile travels to lookout range, dealing double damage to each ship it passes through | 10000ms for each ship damaged |  0ms | None| Lookout |
+| Ultimate | Free Spirit | The captain's free spirit flows through the ship allowing it to sail at double its normal speed for 20000ms | 60000ms |  0ms | None | None |
+| Passive | TBC | TBC | N/A |  N/A | None | None |
 
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
