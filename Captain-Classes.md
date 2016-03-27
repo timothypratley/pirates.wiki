@@ -11,14 +11,9 @@ Their disciplined crews perform all actions like clockwork generally providing s
 
 | Type | Name | Description | Cooldown |Warmup | Target | Range 
 |------|------|------|------|------|------|------|
-| Primary | Salvo | Your next gun shot fires 3 times without reloading.  If this is a broadside, the broadside fires 3 times without reloading | 10000ms per gun, i.e. 30000ms for galleon broadside |  2000ms | Other | Gun |
-| Secondary | Highest bidder | Repairs up to 100 damage to the targetted ship | 2000ms per hull damage repaired |  0ms | Ship | Boarding |
-
-
-## Abilities
-Ultimate: Letter of Marque - Invulnerable for 15 seconds
-Primary: Salvo - Your cannons fire 3x without reloading
-Secondary: Highest bidder - repairs 100 hull on any targeted ship
+| Primary | Salvo | Your next gun shot fires 3 times without reload cooldown.  If this is a broadside, the broadside fires 3 times without reloading | 5000ms per gun, i.e. 15000ms for galleon broadside |  2000ms | Other | Gun |
+| Secondary | Highest bidder | Repairs up to 100 damage to the targetted ship | 1000ms per hull damage repaired |  0ms | Ship | Boarding |
+| Ultimate | Letter Of Marque | The captain's ship is invulnerable to all gun damage for the next 15000ms | 1000ms per hull damage mitigated |  0ms | Self | None |
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
 # Mutineer
