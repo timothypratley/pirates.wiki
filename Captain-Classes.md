@@ -47,7 +47,9 @@ Previously serving in the Majesty's navy, Renegades combine military experience 
 # Smuggler
 Stealth based with favored terrain
 
-## Abilities
-Primary: cloak
-Secondary: blink
-Ultimate: Ambush - Fires 5x cannon salvos without reloading
+| Type | Name | Description | Cooldown |Warmup | Target | Range 
+|------|------|------|------|------|------|------|
+| Primary | Controlled capsize | The captain performs a controlled capsize effectively hiding the ship, making it disappear completely from view.   | The amount of time the ship was previously cloaked, or 10000ms is the ship has not previously cloaked this spawn. |  0ms | None | None |
+| Secondary | Convenient squall | The captain darts the ship into a squall, effectively teleporting it 3 ship lengths in the direction of its current travel | 10000ms for each remaining hull point |  0ms | None| None |
+| Ultimate | Ambush | Only works while the ship is completely becalmed.  Immediately fires all guns 5 times in a salvo, ignoring existing gun timers. | Until the next cloak |  0ms | None | Gun |
+| Passive | TBC | TBC | N/A |  N/A | None | None |
