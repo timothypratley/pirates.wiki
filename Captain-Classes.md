@@ -14,6 +14,7 @@ Their disciplined crews perform all actions like clockwork generally providing s
 | Primary | Salvo | Your next gun shot fires 3 times without reload cooldown.  If this is a broadside, the broadside fires 3 times without reloading | 5000ms per gun, i.e. 15000ms for galleon broadside |  2000ms | Other | Gun |
 | Secondary | Highest bidder | Repairs up to 100 damage to the targetted ship | 1000ms per hull damage repaired |  0ms | Ship | Boarding |
 | Ultimate | Letter Of Marque | The captain's ship is invulnerable to all gun damage for the next 15000ms | 1000ms per hull damage mitigated |  0ms | Self | None |
+| Passive | TBC | TBC | N/A |  N/A | None | None |
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
 # Mutineer
@@ -23,10 +24,12 @@ Typically trained and served as first mates these captains are missing the refin
 
 Natural opportunists more often than not leading a ragtag mistrustful crew Mutineers use their quick decision making and take it when it comes nature
 
-## Abilities
-Primary Mutiny - 50% chance to deal 50% damage to your opponent or 50% to you.
-Mass Mutiny (ultimate) steals 10% of crew from all surrounding ships.
-Secondary - Rousing Speech: Doubles your crew for 10 seconds.
+| Type | Name | Description | Cooldown |Warmup | Target | Range 
+|------|------|------|------|------|------|------|
+| Primary | Mutiny | The captain attempt to instill mutiny in the targeted ship.  There is a 50% chance of success.  On success the targeted ship loses 50% of its remaining hull points.  On failure, the captain's crew try to mutinity, costing his ship 50% of its remaining hull points | 15000ms for success, 5000ms for failure |  0ms | Other | Boarding |
+| Secondary | Rousing speech | The captain's rousing speech halves RELOAD and CREW times for the next 10000ms | 60000ms |  0ms | Self | None |
+| Ultimate | Mass Mutiny | The captain instills minor mutiny in all surrounding ships excluding their own, causing 10% of their crew to desert and applying the _Mutineed_ affect.  The _Mutineed_ effect can stack 4 times.  While affected by _Mutineed_ RELOAD and CREWING times are increased by 10% for each affect applied | 2000ms per ship affected |  0ms | Self | Lookout |
+| Passive | TBC | TBC | N/A |  N/A | None | None |
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
 # Renegade
