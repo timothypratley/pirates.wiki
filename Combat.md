@@ -5,7 +5,7 @@ Basic cannons deal 5 damage.  To fire your first/bow gun, press the GUN1 key (8 
 
 | Action | Base time | Description |
 |------|------|------|
-| Crew | 1500ms | Required for an uncrewed gun to fire, occurs before the gun fires |
+| Crew | 2500ms | Required for an uncrewed gun to fire, occurs before the gun fires |
 | Load | 1000ms | Required for a crewed gun to fire, occurs before the gun fires |
 
 Gun statuses are represented graphically in game  Consider the following examples:
@@ -17,6 +17,19 @@ Newly spawned frigate equipped with 6 guns
 | 1 | 2 | 3 | 4 | 5 | 6 |
 |------|------|------|------|------|------|
 | A | A | A | A | A | A |
+| 0ms | 0ms| 0ms| 0ms| 0ms| 0ms|
+
+Frigates have 4 gun crew, so player fires fires AFT(1), BOW(2), and STAR(3,4)(broadside, 2 guns) all simultaneously
+
+BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|------|------|------|------|------|------|
+| R | R | R | R | U | U |
+| 1000ms | 1000ms| 1000ms| 1000ms| 2500ms| 2500ms|
+
+
+
 
 # Abilities
 Abilities can be used to turn the tide of battle, and typically have the following target types and ranges
