@@ -28,7 +28,7 @@ Abilities can be used to turn the tide of battle, and typically have the followi
 | Boarding | This ability is only effective when the target is within half a ship length of the activating captain's ship
 | Gun | This ability is only effective when the target is within gun range of the activating captain's ship |
 | Lookout | This ability is only effect when the target is within lookout range (on the same screen) of the activating captain's ship |
-| Map range | This ability is only effective when the target is within the same map of the activating captain's ship
+| Map | This ability is only effective when the target is within the same map of the activating captain's ship
 
 
 The core mechanic is shooting 
