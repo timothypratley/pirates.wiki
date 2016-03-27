@@ -32,7 +32,26 @@ BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
 | R | R | R | R | U | U |
 | 1000ms | 1000ms| 1000ms| 1000ms| 2500ms| 2500ms|
 
-The captain sees danger on the starboard and wants to fire again.  The following fire option is available
+The captain sees danger on the starboard and wants to fire again.  The following fire option is available in 1000ms
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|------|------|------|------|------|------|
+| A | A | A | A | U | U |
+| 0ms | 0ms| 0ms| 0ms| 1500ms| 1500ms|
+
+The captain fires AFT(1) and BOW(2)
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|------|------|------|------|------|------|
+| F! | F! | A | A | U | U |
+| 0ms | 0ms| 0ms| 0ms| 1500ms| 1500ms|
+
+The starboard broadside is available in 1500ms
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|------|------|------|------|------|------|
+| A | A | U | U | F! | F! |
+| 0ms | 0ms| 2500ms| 2500ms| 1500ms| 1500ms|
 
 +1000ms
 
