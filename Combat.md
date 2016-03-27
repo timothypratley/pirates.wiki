@@ -19,7 +19,7 @@ Newly spawned frigate equipped with 6 guns
 | A | A | A | A | A | A |
 | 0ms | 0ms| 0ms| 0ms| 0ms| 0ms|
 
-Frigates have 4 gun crew, so player fires fires AFT(1), BOW(2), and STAR(3,4)(broadside, 2 guns) all simultaneously
+Frigates have 4 gun crew, so the captain fires fires AFT(1), BOW(2), and PORT(3,4)(broadside, 2 guns) all simultaneously
 
 BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
 
@@ -28,7 +28,12 @@ BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
 | R | R | R | R | U | U |
 | 1000ms | 1000ms| 1000ms| 1000ms| 2500ms| 2500ms|
 
+The captain sees danger on the starboard and wants to fire again.  The following fire option is available
 
++1000ms
+AFT(1), BOW(2) = BOOM/BOOM (2 simultaneous booms)
++1500ms 
+PORT(5,6) = BOOMBOOM 
 
 
 # Abilities
