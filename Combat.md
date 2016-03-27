@@ -21,6 +21,10 @@ Newly spawned frigate equipped with 6 guns
 
 Frigates have 4 gun crew, so the captain fires fires AFT(1), BOW(2), and PORT(3,4)(broadside, 2 guns) all simultaneously
 
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|------|------|------|------|------|------|
+| F! | F! | F! | F! | U | U |
+
 BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
