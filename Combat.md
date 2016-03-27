@@ -17,7 +17,19 @@ Abilities can be used to turn the tide of battle, and typically have the followi
 |------|-------|
 | None | This ability does not target anything.  Read the ability text for details . |
 | Self | This ability is centered on your ship.  Combine this with the range for details of what this ability effects |
-| Ship | This ability targets any ship, including your self |
+| Ship | This ability targets any ship, including your self.  Check the range to ensure it is a valid target |
+| Other | This ability targets another ship, NOT including your self.  Check the range to ensure it is a valid target |
+
+## Range
+
+| Range | Description |
+|------|------|
+| None | This ability does not have a specific range  Read the ability text for details |
+| Boarding | This ability is only effective when the target is within half a ship length of the activating captain's ship
+| Gun | This ability is only effective when the target is within gun range of the activating captain's ship |
+| Lookout | This ability is only effect when the target is within lookout range (on the same screen) of the activating captain's ship |
+| Map range | This ability is only effective when the target is within the same map of the activating captain's ship
+
 
 The core mechanic is shooting 
 Entry level ship is fast and small, maneuvrable and can go really close to land, it has 1 deck gun, aiming straight forward.  To fire press space
