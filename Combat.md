@@ -2,8 +2,9 @@ This article describes the combat system.
 
 # Guns
 Basic cannons deal 5 damage.  To fire your first/bow gun, press the GUN1 key (8 by default).  To fire successfully the gun must be crewed, and then loaded, fired, and then cleaned.  Once a gun is crewed, it does not need to be crewed again.  Times are defined as follows:
-| Action | Base time | Description
-|------|------|
+
+| Action | Base time | Description |
+|------|------|------|
 | Crew | 1500ms | Required for an uncrewed gun to fire, occurs before the gun fires |
 | Load | 1000ms | Required for a crewed gun to fire, occurs before the gun fires |
 | Clean | 1000ms | Required before the gun crew can leave to another gun |
