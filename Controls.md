@@ -4,7 +4,7 @@
 |------|------|------|
 | GBOW | Bow gun | 8 | 
 | GAFT | Aft gun | 2 |
-| SUP | Sails up (speed up) |
-| SDOWN | Sails down (slow down) |
+| SUP | Sails up (speed up) | W |
+| SDOWN | Sails down (slow down) | S |
 
 
