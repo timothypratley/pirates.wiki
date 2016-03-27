@@ -1,7 +1,7 @@
 This article describes the combat system.
 
 # Guns
-Basic cannons deal 5 damage.  To fire your first/bow gun, press the GUN1 key (8 by default).  To fire successfully the gun must be crewed, and then loaded, and then cleaned.
+Basic cannons deal 5 damage.  To fire your first/bow gun, press the GUN1 key (8 by default).  To fire successfully the gun must be crewed, and then loaded, fired, and then cleaned.
 
 
 # Abilities
