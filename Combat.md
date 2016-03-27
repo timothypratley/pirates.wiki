@@ -1,3 +1,12 @@
+This article describes the combat system.
+
+# Guns
+Basic cannons deal 5 damage.  To fire your first/bow gun, press the GUN1 key.  
+
+
+# Abilities
+
+
 The core mechanic is shooting 
 Entry level ship is fast and small, maneuvrable and can go really close to land, it has 1 deck gun, aiming straight forward.  To fire press space
 
