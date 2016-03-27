@@ -9,6 +9,12 @@ Freebooters are unique in their ability to rapidly draft a willing crew at a mom
 
 Their disciplined crews perform all actions like clockwork generally providing shorter cooldowns then their opponents and they are the only type of Captain able to completely repair their ship at sea.
 
+| Type | Name | Description | Cooldown |Warmup | Target | Range 
+|------|------|------|------|------|------|------|
+| Primary | Salvo | Your next gun shot fires 3 times without reloading.  If this is a broadside, the broadside fires 3 times without reloading | 10000ms per gun, i.e. 30000ms for galleon broadside |  2000ms | Other | Gun |
+| Secondary | Highest bidder | Repairs up to 100 damage to the targetted ship | 100ms per hull damage repaired |  0ms | Ship | Boarding |
+
+
 ## Abilities
 Ultimate: Letter of Marque - Invulnerable for 15 seconds
 Primary: Salvo - Your cannons fire 3x without reloading
