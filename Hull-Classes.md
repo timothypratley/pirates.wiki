@@ -56,7 +56,7 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 3 second (to reach top speed) |
-| Crew | 8 (2 gun crew) |
+| Crew | 8 (3 gun crew) |
 | Gun emplacements | 6 (2 port, 2 starboard, 1 aft, 1 stern) |
 | Gun penalty | 1 knots for each gun after the second |
 | Hull | 60 |
@@ -68,7 +68,7 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 4 second (to reach top speed) |
-| Crew | 12 (3 gun crew) |
+| Crew | 12 (4 gun crew) |
 | Gun emplacements | 8 (3 port, 3 starboard, 1 aft, 1 stern) |
 | Gun penalty | 1 knots for each gun after the fourth |
 | Hull | 80 |
