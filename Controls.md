@@ -10,6 +10,7 @@
 | GPORT1 | Port gun 1 | 9 | 
 | GPORT2 | Port gun 2 | 6 |
 | GPORT3 | Port gun 3 | 3 |
+| BSIDE | Broadside modifier | SHIFT and any of the starboard or port guns will fire a broadside from that side of the ship |
 | SUP | Sails up (speed up) | W |
 | SDOWN | Sails down (slow down) | S |
 | RSTAR | Rudder starboard | A |
