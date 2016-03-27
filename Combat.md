@@ -31,9 +31,12 @@ BOOM(1)/BOOM(2)/BOOMBOOM(3,4)
 The captain sees danger on the starboard and wants to fire again.  The following fire option is available
 
 +1000ms
-AFT(1), BOW(2) = BOOM/BOOM (2 simultaneous booms)
+
+AFT(1), BOW(2)  BOOM/BOOM (2 simultaneous booms)
+
 +1500ms 
-PORT(5,6) = BOOMBOOM 
+
+PORT(5,6)  BOOMBOOM 
 
 
 # Abilities
