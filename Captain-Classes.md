@@ -28,7 +28,7 @@ Natural opportunists more often than not leading a ragtag mistrustful crew Mutin
 |------|------|------|------|------|------|------|
 | Primary | Mutiny | The captain attempt to instill mutiny in the targeted ship.  There is a 50% chance of success.  On success the targeted ship loses 50% of its remaining hull points.  On failure, the captain's crew try to mutinity, costing his ship 50% of its remaining hull points | 15000ms for success, 5000ms for failure |  0ms | Other | Boarding |
 | Secondary | Rousing speech | The captain's rousing speech halves RELOAD and CREW times for their ship for the next 10000ms | 60000ms |  0ms | Self | None |
-| Ultimate | Mass Mutiny | The captain instills minor mutiny in all surrounding ships excluding their own, causing 10% of their crew to desert and applying the _Mutineed_ affect.  The _Mutineed_ effect can stack 4 times.  While affected by _Mutineed_ RELOAD and CREWING times are increased by 10% for each affect applied | 2000ms per ship affected |  0ms | Self | Lookout |
+| Ultimate | Mass Mutiny | The captain instills minor mutiny in all surrounding ships excluding their own, causing 10% of their crew to desert and applying the _Mutineed_ affect.  The _Mutineed_ effect can stack 4 times.  While affected by _Mutineed_ RELOAD and CREWING times are increased by 10% for each affect applied | 20000ms per ship affected |  0ms | Self | Lookout |
 | Passive | TBC | TBC | N/A |  N/A | None | None |
 
 [Back to top](#freebooter-mutineer-renegade-smuggler)
