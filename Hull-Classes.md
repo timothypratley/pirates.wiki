@@ -4,7 +4,7 @@ Any captain worth their salt can get their hands on the swift and maneuverable s
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 1 second (to reach top speed) |
-| Crew | 2 |
+| Crew | 2 (1 gun crew) |
 | Gun emplacements | 1 (bow or stern) |
 | Gun penalty | 0 knots |
 | Hull | 20 |
@@ -43,7 +43,7 @@ The first hull along the way to a full ship of the line, caravels represent a po
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 2 second (to reach top speed) |
-| Crew | 3 |
+| Crew | 3 (1 gun crew) |
 | Gun emplacements | 2 (aft and stern) |
 | Gun penalty | 2 knots (for each gun beyond the first) |
 | Hull | 40 |
@@ -56,7 +56,7 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 3 second (to reach top speed) |
-| Crew | 8 |
+| Crew | 8 (2 gun crew) |
 | Gun emplacements | 6 (2 port, 2 starboard, 1 aft, 1 stern) |
 | Gun penalty | 1 knots for each gun after the second |
 | Hull | 60 |
@@ -68,7 +68,7 @@ This hull is the first access most captains have to a Ship Of The Line, capable 
 | Attribute| Value |
 | --- | --- |
 | Acceleration | 4 second (to reach top speed) |
-| Crew | 12 |
+| Crew | 12 (3 gun crew) |
 | Gun emplacements | 8 (3 port, 3 starboard, 1 aft, 1 stern) |
 | Gun penalty | 1 knots for each gun after the fourth |
 | Hull | 80 |
