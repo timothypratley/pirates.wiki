@@ -10,7 +10,7 @@ TBC formula but essentially log2 taper or similar, lose half last week's renown 
 
 # Prize money 
 Each time a Ship is sunk the Captain earns a calculated amount of prize money 
-Captains give most of their prize money to their Hulls owner however retain a small amount for their use or profit 
+Captains give most of their prize money to their Hulls owner however retain a small amount for their use or profit.  Captains who can save enough prize money can buy their own ship
 
 # Owners
 Owners will offer Hulls based on Captains renown according to following table
